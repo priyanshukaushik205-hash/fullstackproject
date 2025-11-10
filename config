@@ -1,0 +1,12 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+	autocrlf = true
+	safecrlf = false
+[remote "origin"]
+	url = https://github.com/Sahil-coder-eng/Cost-Optimizer.git
+	fetch = +refs/heads/*:refs/remotes/origin/*

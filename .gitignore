@@ -1,0 +1,22 @@
+# === Ignore node_modules ===
+node_modules/
+backend/node_modules/
+my-react-app/node_modules/
+
+# === Ignore build outputs ===
+build/
+dist/
+deploy_package/
+my-react-app/.netlify/
+my-react-app/.vercel/
+my-react-app/build/
+my-react-app/dist/
+
+# === Ignore environment and logs ===
+.env
+.env.local
+*.log
+
+# === System files ===
+.DS_Store
+Thumbs.db
